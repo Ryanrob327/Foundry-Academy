@@ -1,0 +1,53 @@
+{
+  "name": "typescript-nextjs-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A TypeScript starter for Next.js that includes all you need to build amazing projects",
+  "keywords": [
+    "nextjs",
+    "starter",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "João Pedro Schmitz (@jpedroschmitz)",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "type-check": "tsc --noEmit",
+    "build:analyze": "next build && next experimental-analyze",
+    "lint": "oxlint --type-aware",
+    "lint:fix": "oxlint --fix --type-aware",
+    "format": "oxfmt --write",
+    "format:check": "oxfmt --check",
+    "format:ci": "oxfmt --list-different .",
+    "postinstall": "husky"
+  },
+  "dependencies": {
+    "@t3-oss/env-nextjs": "0.13.11",
+    "babel-plugin-react-compiler": "1.0.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.7.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "typescript": "7.0.2"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs}": [
+      "oxlint --fix",
+      "oxfmt --write --no-error-on-unmatched-pattern"
+    ]
+  },
+  "packageManager": "pnpm@12.29.0"
+}
